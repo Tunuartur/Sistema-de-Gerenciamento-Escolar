@@ -57,3 +57,5 @@ print(f"  Média Final : {media_final:.2f}")
 print(f"  Situação    : {situacao}")
 print(f"\n  >> {mensagem} <<")
 print("=" * 50)
+
+input("\nPressione Enter para sair...")
